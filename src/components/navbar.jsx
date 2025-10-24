@@ -26,7 +26,7 @@ export function Navbar() {
       <div className="max-w-7xl mx-auto px-4 py-5 flex items-center justify-between">
         {/* Logo */}
         <div className="text-2xl md:text-3xl font-display font-bold text-white tracking-wide">
-          Ponnapalli <span className="text-teal-400">Mahesh</span>
+          Maramreddy <span className="text-teal-400">Harsha</span>
         </div>
 
         {/* Desktop Menu */}
@@ -112,7 +112,7 @@ export function Navbar() {
           {/* Download Resume Button for Desktop */}
           <li>
             <a
-              href="/ponnapallimahesh-resume.pdf"
+              href="/Harshavardhan_resume .pdf"
               download
               className="ml-4 px-4 py-2 bg-white text-teal-700 border-2 border-teal-400 rounded-lg hover:bg-teal-500 hover:text-white transition-colors duration-300 flex items-center gap-2 font-semibold shadow-md"
               title="Download Resume"
@@ -209,7 +209,7 @@ export function Navbar() {
               transition={{ delay: 0.05 * navItems.length }}
             >
               <a
-                href="/ponnapallimahesh-resume.pdf"
+                href="/Harshavardhan_resume .pdf"
                 download
                 className="mt-2 px-4 py-2 bg-white text-teal-600 rounded-lg hover:text-white hover:bg-teal-500 border-2 border-teal-700 transition-colors duration-300 flex items-center gap-2 font-semibold"
               >

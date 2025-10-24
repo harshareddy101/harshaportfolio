@@ -6,11 +6,11 @@ export function Education() {
     {
       id: 1,
       degree:
-        "Bachelor of Technology - Artificial Intelligence & Machine Learning",
-      institution: "Vasireddy Venkatadri Institute of Technology",
+        "Bachelor of Technology - Computer Science & Engineering",
+      institution: "Chalapathi Institute Of Engineering & Technology",
       year: "2021 - 2025",
       details: "Focused on Full Stack Web Development, Data Structures and AI.",
-      score: "CGPA: 8.21 / 10",
+      score: "CGPA: 7.58 / 10",
     },
     {
       id: 2,
@@ -19,12 +19,12 @@ export function Education() {
       year: "2019 - 2021",
       details:
         "Specialized in Mathematics, Physics, and Chemistry with strong academic performance.",
-      score: "Percentage: 93.2%",
+      score: "Percentage: 83.1%",
     },
     {
       id: 3,
       degree: "SSC - 10th",
-      institution: "St.Laurel's English Medium School",
+      institution: "Bashyam High School",
       year: "2018 - 2019",
       details:
         "Completed foundational education with excellence and leadership roles.",

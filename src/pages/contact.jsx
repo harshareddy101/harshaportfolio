@@ -18,10 +18,10 @@ export function Contact() {
 
     emailjs
       .sendForm(
-        "service_0gpkvuw", // ✅ replace with your EmailJS Service ID
-        "template_nspoxrb", // ✅ replace with your Template ID
+        "service_9twdd2i", // ✅ replace with your EmailJS Service ID
+        "template_cw97a2e", // ✅ replace with your Template ID
         formRef.current,
-        "K2XOH1oPCYiA7NkKY" // ✅ replace with your Public Key
+        "P_bP6nLp_NfuSF99b" // ✅ replace with your Public Key
       )
       .then(
         () => {
@@ -91,10 +91,10 @@ export function Contact() {
               <div className="flex items-center gap-4 text-gray-300">
                 <FaEnvelope className="text-teal-400 text-xl" />
                 <a
-                  href="mailto:ponnapallimahesh49@gmail.com"
+                  href="mailto:maramreddyharshavardhan@gmail.com"
                   className="hover:text-teal-400 transition"
                 >
-                  ponnapallimahesh49@gmail.com
+                maramreddyharshavardhan@gmail.com
                 </a>
               </div>
 
@@ -107,7 +107,7 @@ export function Contact() {
             {/* Social Links */}
             <div className="flex gap-6 mt-8">
               <a
-                href="https://github.com/ponnapallimahesh49"
+                href="https://github.com/harshareddy101"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-3xl text-gray-400 hover:text-teal-400 transition-transform transform hover:scale-110"
@@ -115,7 +115,7 @@ export function Contact() {
                 <FaGithub />
               </a>
               <a
-                href="https://linkedin.com/in/ponnapalli-mahesh"
+                href="https://linkedin.com/in/harsha-maramreddy-5b6758300"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-3xl text-gray-400 hover:text-teal-400 transition-transform transform hover:scale-110"
@@ -127,7 +127,7 @@ export function Contact() {
             {/* Hire Me under Social Links */}
             <div className="mt-6">
               <a
-                href="mailto:ponnapallimahesh49@gmail.com"
+                href="mailto:maramreddyharshavardhan@gmail.com"
                 className="inline-block px-5 py-2 bg-teal-500 text-slate-900 font-semibold rounded-lg hover:bg-teal-400 transition duration-300"
               >
                 💼 Hire Me
@@ -207,7 +207,7 @@ export function Contact() {
 
       {/* Floating Hire Me Button */}
       <a
-        href="mailto:ponnapallimahesh49@gmail.com"
+        href="mailto:harshavardhan@gmail.com"
         className="fixed bottom-6 right-6 bg-teal-500 text-slate-900 font-semibold px-5 py-3 rounded-full shadow-lg hover:bg-teal-400 transition duration-300"
       >
         💼 Hire Me

@@ -7,7 +7,7 @@ import { CertificatesHome } from "../components/certificationsforhome";
 
 export function About() {
   return (
-    <div className="bg-white dark:bg-slate-900 text-black dark:text-white flex flex-col transition-colors duration-300">
+    <div className=" bg-slate-900 text-black flex flex-col transition-colors duration-300">
       <Navbar />
 
       <section className="min-h-screen mt-20 px-4 md:px-12 py-16 w-full">
@@ -17,13 +17,13 @@ export function About() {
           </h1>
 
           <div className="flex justify-center items-center">
-            <div className="bg-gray-100 dark:bg-slate-800 border border-teal-500 rounded-2xl p-10 shadow-2xl w-full max-w-5xl transition-colors duration-300">
-              <p className="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
+            <div className=" bg-slate-800 border border-teal-500 rounded-2xl p-10 shadow-2xl w-full max-w-5xl transition-colors duration-300">
+              <p className="text-lg leading-relaxed text-gray-100 dark:text-gray-300">
                 Hello! I'm{" "}
                 <span className="text-teal-400 font-semibold">
-                  Ponnapalli Mahesh
+                  Harsha Vardhan
                 </span>
-                , a passionate MERN-Stack developer focused on building
+                , a passionate web developer focused on building
                 responsive, scalable, and visually engaging web applications. I
                 specialize in creating seamless user interfaces using{" "}
                 <span className="text-teal-400">
@@ -32,7 +32,7 @@ export function About() {
                 , while ensuring performance, accessibility, and maintainable
                 code. I also have experience in full-stack development with{" "}
                 <span className="text-teal-400">
-                  Node.js, Express, and MongoDB
+                  Node.js
                 </span>
                 . I enjoy exploring new technologies, working on impactful
                 projects, and continuously improving my skills to deliver

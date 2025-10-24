@@ -27,7 +27,7 @@ import {
 export function SkillHome() {
   const skillsData = [
     {
-      category: "Frontend",
+            category: "Frontend",
       skills: [
         { name: "HTML5", icon: <SiHtml5 className="text-orange-500" /> },
         { name: "CSS3", icon: <SiCss3 className="text-blue-500" /> },
@@ -47,9 +47,9 @@ export function SkillHome() {
     {
       category: "Backend & Database",
       skills: [
-        { name: "Node.js", icon: <SiNodedotjs className="text-green-500" /> },
-        { name: "Express.js", icon: <SiExpress className="text-gray-300" /> },
-        { name: "MongoDB", icon: <SiMongodb className="text-green-600" /> },
+        // { name: "Node.js", icon: <SiNodedotjs className="text-green-500" /> },
+        // { name: "Express.js", icon: <SiExpress className="text-gray-300" /> },
+        // { name: "MongoDB", icon: <SiMongodb className="text-green-600" /> },
         { name: "MySQL", icon: <SiMysql className="text-blue-400" /> },
       ],
     },
@@ -58,12 +58,11 @@ export function SkillHome() {
       skills: [
         { name: "Python", icon: <FaPython className="text-yellow-400" /> },
         { name: "Core Java", icon: <FaJava className="text-blue-400" /> },
-        {
-          name: "LeetCode",
-          icon: <SiLeetcode className="text-orange-400" />,
-          link: "https://leetcode.com/Maheshponnapalli/",
-        },
-        ,
+        // {
+        //   name: "LeetCode",
+        //   icon: <SiLeetcode className="text-orange-400" />,
+        //   link: "https://leetcode.com/Maheshponnapalli/",
+        // },
       ],
     },
     {
@@ -71,7 +70,7 @@ export function SkillHome() {
       skills: [
         { name: "Git", icon: <SiGit className="text-orange-600" /> },
         { name: "GitHub", icon: <SiGithub className="text-white" /> },
-        { name: "Postman", icon: <SiPostman className="text-orange-500" /> },
+        // { name: "Postman", icon: <SiPostman className="text-orange-500" /> },
         { name: "Figma", icon: <SiFigma className="text-pink-500" /> },
       ],
     },

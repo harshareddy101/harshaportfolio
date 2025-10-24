@@ -12,15 +12,15 @@ export function ProjectsHome() {
       tools: ["React", "Tailwindcss", "API Fetching", "Context API"],
       link: "https://mystore-ten-psi.vercel.app/",
     },
-    {
-      id: 2,
-      title: "Agri-Management",
-      description:
-        "A Django based web application used for predicting amount of yield, seasonal crop suggestion, Weather Forecasting and a chatbot of FAQ related to Farming.",
-      image: "project1.png",
-      tools: ["Django", "Machine Learning", "NLP", "API", "AWS"],
-      link: "https://github.com/ponnapallimahesh49/agri-management",
-    },
+    // {
+    //   id: 2,
+    //   title: "Agri-Management",
+    //   description:
+    //     "A Django based web application used for predicting amount of yield, seasonal crop suggestion, Weather Forecasting and a chatbot of FAQ related to Farming.",
+    //   image: "project1.png",
+    //   tools: ["Django", "Machine Learning", "NLP", "API", "AWS"],
+    //   link: "https://github.com/ponnapallimahesh49/agri-management",
+    // },
     {
       id: 3,
       title: "Pagination",
@@ -74,7 +74,7 @@ export function ProjectsHome() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, ease: "easeOut" }}
-              className="bg-gray-100 dark:bg-slate-800 border border-teal-500 rounded-2xl overflow-hidden shadow-lg hover:shadow-teal-500/40 transition-transform hover:-translate-y-2 duration-300 max-w-sm w-full flex flex-col"
+              className=" bg-slate-800 border border-teal-500 rounded-2xl overflow-hidden shadow-lg hover:shadow-teal-500/40 transition-transform hover:-translate-y-2 duration-300 max-w-sm w-full flex flex-col"
             >
               <div className="h-48 w-full overflow-hidden">
                 <img
@@ -89,14 +89,14 @@ export function ProjectsHome() {
                   <h3 className="text-2xl font-bold text-teal-400 mb-2">
                     {project.title}
                   </h3>
-                  <p className="text-gray-700 dark:text-gray-300 text-sm mb-4 h-20 overflow-hidden">
+                  <p className="text-gray-200 dark:text-gray-300 text-sm mb-4 h-20 overflow-hidden">
                     {project.description}
                   </p>
                   <div className="flex flex-wrap gap-2 mb-6">
                     {project.tools.map((tool, index) => (
                       <span
                         key={index}
-                        className="px-3 py-1 text-xs bg-gray-300 dark:bg-slate-700 text-teal-300 rounded-full"
+                        className="px-3 py-1 text-xs bg-slate-700 text-teal-300 rounded-full"
                       >
                         {tool}
                       </span>
